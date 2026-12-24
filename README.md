@@ -2,7 +2,7 @@
 
 I'm a freelance machine learning and AI engineer. I build AI assistants that answer questions from a company's documents, along with LLM apps and recommendation systems.
 
-**[Portfolio and live demos](https://muhammad-ali-ijaz-portfolio.vercel.app)** · **[Email me](mailto:maliijaz2002@gmail.com)**
+**[Portfolio and live demos](https://muhammad-ali-ijaz-portfolio.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/muhammad-ali-ijaz-2b2825266)** · **[Email me](mailto:maliijaz2002@gmail.com)**
 
 ## Projects
 
